@@ -1,0 +1,17 @@
+{
+  "name": "homework8-clickup-api-cypress",
+  "version": "1.0.0",
+  "description": "API tests for ClickUp Goals using Cypress",
+  "license": "ISC",
+  "author": "Yulia Terenteva",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "cy:open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^15.16.0",
+    "dotenv": "^17.4.2"
+  }
+}
